@@ -1,6 +1,6 @@
 # Darshan Yadav
 
-Field CTO at [Seclore](https://www.seclore.com). 18+ years building and securing enterprise software. IIT Bombay. Based in Mumbai.
+Field CTO at [Seclore](https://www.seclore.com). 18+ years building and securing enterprise data. IIT Bombay. Based in Dubai\Mumbai.
 
 I work on the security problems that show up when AI agents start reading, moving and acting on enterprise data. My view: AI security is a context problem, not a model problem. The model is the engine. The data it can reach is the attack surface.
 
